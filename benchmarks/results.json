@@ -1,0 +1,75 @@
+{
+  "environment": {
+    "os": "Windows-11-10.0.26300-SP0",
+    "cpu": "Intel64 Family 6 Model 165 Stepping 2, GenuineIntel",
+    "cpu_cores": 8,
+    "ram": "7.8 GB",
+    "python": "3.13.6",
+    "java": "java version \"21.0.12.1\" 2026-08-18 LTS",
+    "app_port": 8181,
+    "mock_port": 9199,
+    "database": "data/benchmark.db",
+    "history_persistence": "enabled (every execution writes one request_history row; payload bodies not stored)"
+  },
+  "benchmarks": {
+    "history_retrieval": {
+      "queries": 500,
+      "page_size": 20,
+      "completed": 500,
+      "failed": 0,
+      "latency": {
+        "count": 500,
+        "avg_ms": 12.75,
+        "p95_ms": 30.75,
+        "min_ms": 3.15,
+        "max_ms": 121.8
+      },
+      "failures_sample": []
+    },
+    "sequential_execution": {
+      "requested": 1000,
+      "completed": 1000,
+      "failed": 0,
+      "success_rate_percent": 100.0,
+      "total_duration_ms": 15348.37,
+      "throughput_per_second": 65.2,
+      "latency": {
+        "count": 1000,
+        "avg_ms": 15.23,
+        "p95_ms": 31.66,
+        "min_ms": 4.68,
+        "max_ms": 68.85
+      },
+      "failures_sample": []
+    },
+    "concurrent_execution": {
+      "requested": 1000,
+      "workers": 20,
+      "completed": 1000,
+      "failed": 0,
+      "success_rate_percent": 100.0,
+      "total_duration_ms": 7710.89,
+      "throughput_per_second": 129.7,
+      "latency": {
+        "count": 1000,
+        "avg_ms": 152.15,
+        "p95_ms": 327.93,
+        "min_ms": 15.98,
+        "max_ms": 624.56
+      },
+      "failures_sample": []
+    }
+  },
+  "warmup": {
+    "requests": 50,
+    "failures": 0
+  },
+  "baseline_direct_target": {
+    "count": 200,
+    "avg_ms": 3.77,
+    "p95_ms": 5.77,
+    "min_ms": 1.41,
+    "max_ms": 27.72
+  },
+  "api_probe_overhead_estimate_ms": 11.46
+}

@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>API Probe</title>
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <!-- ======================================================= -->
+  <!-- Header: app title, environment selector, theme toggle   -->
+  <!-- ======================================================= -->
+  <header class="app-header">
+    <div class="brand">
+      <span class="brand-mark">&lt;/&gt;</span>
+      <span class="brand-name">API Probe</span>
+    </div>
+
+    <div class="header-actions">
+      <label class="sr-only" for="environment-select">Active environment</label>
+      <select id="environment-select" title="Active environment">
+        <option value="">No environment</option>
+      </select>
+      <button id="manage-environments-btn" type="button" class="btn btn-ghost" title="Create, edit or delete environments">
+        Manage
+      </button>
+      <a class="btn btn-ghost" href="/swagger-ui.html" target="_blank" rel="noopener">Swagger</a>
+      <button id="theme-toggle" type="button" class="btn btn-ghost" aria-label="Toggle dark and light theme">Theme</button>
+    </div>
+  </header>
+
+  <div class="app-body">
+    <!-- ===================================================== -->
+    <!-- Sidebar: new request, collections, history            -->
+    <!-- ===================================================== -->
+    <aside class="sidebar">
+      <button id="new-request-btn" type="button" class="btn btn-primary btn-block">+ New request</button>
+
+      <label class="sr-only" for="examples-select">Load an example request</label>
+      <select id="examples-select" class="examples-select" title="Load a ready-made request against the free FreeAPI.app service">
+        <option value="">Load an example…</option>
+        <optgroup label="Public data">
+          <option value="freeapi-quote">FreeAPI · random quote</option>
+          <option value="freeapi-joke">FreeAPI · random joke</option>
+          <option value="freeapi-product">FreeAPI · random product</option>
+          <option value="freeapi-meal">FreeAPI · random meal</option>
+          <option value="freeapi-dog">FreeAPI · random dog breed</option>
+          <option value="freeapi-cat">FreeAPI · random cat breed</option>
+          <option value="freeapi-stock">FreeAPI · random NSE stock</option>
+          <option value="freeapi-random-user">FreeAPI · random user</option>
+        </optgroup>
+        <optgroup label="Paginated lists">
+          <option value="freeapi-users">FreeAPI · users (paginated)</option>
+          <option value="freeapi-books">FreeAPI · books (paginated)</option>
+          <option value="freeapi-youtube">FreeAPI · YouTube videos (paginated)</option>
+        </optgroup>
+      </select>
+
+      <section class="side-section">
+        <div class="side-section-head">
+          <h2>Collections</h2>
+          <button id="new-collection-btn" type="button" class="btn btn-mini" title="Create collection">+ New</button>
+        </div>
+        <div id="collections-list" class="side-list">
+          <p class="empty-state">No collections yet.</p>
+        </div>
+      </section>
+
+      <section class="side-section side-history">
+        <div class="side-section-head">
+          <h2>History</h2>
+          <button id="clear-history-btn" type="button" class="btn btn-mini btn-danger-ghost" title="Clear all history">Clear</button>
+        </div>
+
+        <input id="history-search" type="search" placeholder="Search by URL..." aria-label="Search history by URL">
+
+        <div class="history-filters">
+          <label class="sr-only" for="history-method">Filter by method</label>
+          <select id="history-method">
+            <option value="">All methods</option>
+            <option>GET</option><option>POST</option><option>PUT</option>
+            <option>PATCH</option><option>DELETE</option><option>HEAD</option><option>OPTIONS</option>
+          </select>
+          <label class="sr-only" for="history-status">Filter by status</label>
+          <input id="history-status" type="text" inputmode="numeric" placeholder="Status" title="Filter by response status code">
+          <label class="sr-only" for="history-sort">Sort</label>
+          <select id="history-sort" title="Sort history">
+            <option value="executedAt">Newest</option>
+            <option value="responseTimeMs">Slowest</option>
+            <option value="statusCode">Status</option>
+          </select>
+        </div>
+
+        <div id="history-list" class="side-list">
+          <p class="empty-state">No requests executed yet.</p>
+        </div>
+
+        <div class="history-pager">
+          <button id="history-prev" type="button" class="btn btn-mini">&lsaquo; Prev</button>
+          <span id="history-page-info">Page 1</span>
+          <button id="history-next" type="button" class="btn btn-mini">Next &rsaquo;</button>
+        </div>
+      </section>
+    </aside>
+
+    <!-- ===================================================== -->
+    <!-- Main workspace                                         -->
+    <!-- ===================================================== -->
+    <main class="workspace">
+      <!-- Request builder -->
+      <section class="request-bar">
+        <div class="request-line">
+          <label class="sr-only" for="method-select">HTTP method</label>
+          <select id="method-select" class="method-select">
+            <option>GET</option><option>POST</option><option>PUT</option>
+            <option>PATCH</option><option>DELETE</option><option>HEAD</option><option>OPTIONS</option>
+          </select>
+
+          <label class="sr-only" for="url-input">Request URL</label>
+          <input id="url-input" type="text" placeholder="https://api.example.com/users?active=true"
+                 autocomplete="off" spellcheck="false">
+
+          <button id="send-btn" type="button" class="btn btn-primary send-btn">
+            <span id="send-label">Send</span>
+          </button>
+          <button id="save-request-btn" type="button" class="btn btn-ghost" title="Save this request to a collection">
+            Save
+          </button>
+        </div>
+
+        <!-- Shows the URL that will actually be requested (after params + variables) -->
+        <div id="resolved-url" class="resolved-url" title="Final URL that will be requested"></div>
+
+        <!-- Secret inputs for the active environment (kept in memory only) -->
+        <div id="secrets-bar" class="secrets-bar hidden"></div>
+      </section>
+
+      <!-- Request configuration tabs -->
+      <section class="request-config">
+        <div class="tab-bar" role="tablist" aria-label="Request configuration">
+          <button type="button" class="tab-btn active" data-tab="params" role="tab" aria-selected="true">Params</button>
+          <button type="button" class="tab-btn" data-tab="headers" role="tab" aria-selected="false">Headers</button>
+          <button type="button" class="tab-btn" data-tab="body" role="tab" aria-selected="false">Body</button>
+          <button type="button" class="tab-btn" data-tab="auth" role="tab" aria-selected="false">Auth</button>
+          <button type="button" class="tab-btn" data-tab="tests" role="tab" aria-selected="false">Tests</button>
+        </div>
+
+        <div class="tab-panel" id="tab-params" role="tabpanel">
+          <div id="params-rows" class="kv-rows"></div>
+          <button id="add-param-btn" type="button" class="btn btn-ghost btn-small">+ Add parameter</button>
+        </div>
+
+        <div class="tab-panel hidden" id="tab-headers" role="tabpanel">
+          <div id="headers-rows" class="kv-rows"></div>
+          <button id="add-header-btn" type="button" class="btn btn-ghost btn-small">+ Add header</button>
+        </div>
+
+        <div class="tab-panel hidden" id="tab-body" role="tabpanel">
+          <div class="body-toolbar">
+            <label for="body-type-select">Body type:</label>
+            <select id="body-type-select">
+              <option value="NONE">None</option>
+              <option value="JSON">JSON</option>
+              <option value="TEXT">Text</option>
+              <option value="FORM">Form data</option>
+            </select>
+            <button id="format-json-btn" type="button" class="btn btn-ghost btn-small hidden">Format JSON</button>
+            <label class="checkbox-inline" title="Store request/response bodies in history for this execution">
+              <input id="store-payloads" type="checkbox"> Store payloads in history
+            </label>
+          </div>
+
+          <p id="body-none-hint" class="muted">This request sends no body.</p>
+          <textarea id="body-text" class="hidden" placeholder='{ "hello": "world" }' spellcheck="false"></textarea>
+          <p id="json-error" class="error-text hidden"></p>
+
+          <div id="form-editor" class="hidden">
+            <div id="form-rows" class="kv-rows"></div>
+            <button id="add-form-btn" type="button" class="btn btn-ghost btn-small">+ Add field</button>
+          </div>
+        </div>
+
+        <div class="tab-panel hidden" id="tab-auth" role="tabpanel">
+          <div class="auth-toolbar">
+            <label for="auth-type-select">Authentication:</label>
+            <select id="auth-type-select">
+              <option value="NONE">No authentication</option>
+              <option value="BEARER">Bearer token</option>
+              <option value="BASIC">Basic auth</option>
+              <option value="API_KEY">API key</option>
+            </select>
+          </div>
+
+          <div id="auth-fields" class="auth-fields">
+            <p id="auth-none-hint" class="muted">The request is sent without authentication headers.</p>
+
+            <div id="auth-bearer" class="hidden">
+              <label for="auth-token">Token</label>
+              <input id="auth-token" type="password" placeholder="Bearer token (never stored)">
+            </div>
+
+            <div id="auth-basic" class="hidden two-col">
+              <div>
+                <label for="auth-username">Username</label>
+                <input id="auth-username" type="text" autocomplete="off">
+              </div>
+              <div>
+                <label for="auth-password">Password</label>
+                <input id="auth-password" type="password" autocomplete="new-password">
+              </div>
+            </div>
+
+            <div id="auth-apikey" class="hidden two-col">
+              <div>
+                <label for="auth-key-name">Key name</label>
+                <input id="auth-key-name" type="text" placeholder="X-API-Key" autocomplete="off">
+              </div>
+              <div>
+                <label for="auth-key-value">Key value</label>
+                <input id="auth-key-value" type="password" placeholder="Never stored" autocomplete="new-password">
+              </div>
+              <div>
+                <label for="auth-key-location">Add to</label>
+                <select id="auth-key-location">
+                  <option value="HEADER">Header</option>
+                  <option value="QUERY">Query parameter</option>
+                </select>
+              </div>
+            </div>
+          </div>
+          <p class="muted small">Credentials are used only while the request executes. They are never saved to history, collections or logs.</p>
+        </div>
+
+        <div class="tab-panel hidden" id="tab-tests" role="tabpanel">
+          <div id="assertion-rows" class="assertion-rows"></div>
+          <button id="add-assertion-btn" type="button" class="btn btn-ghost btn-small">+ Add assertion</button>
+        </div>
+      </section>
+
+      <!-- Response viewer -->
+      <section class="response-area">
+        <div class="response-head">
+          <div class="response-metrics">
+            <span id="response-status" class="status-pill idle">No response</span>
+            <span id="response-time" class="metric">-- ms</span>
+            <span id="response-size" class="metric">-- bytes</span>
+          </div>
+          <div class="response-actions">
+            <button id="copy-response-btn" type="button" class="btn btn-ghost btn-small" disabled>Copy</button>
+            <button id="download-response-btn" type="button" class="btn btn-ghost btn-small" disabled>Download</button>
+          </div>
+        </div>
+
+        <div class="tab-bar" role="tablist" aria-label="Response views">
+          <button type="button" class="tab-btn active" data-resp-tab="pretty" role="tab" aria-selected="true">Pretty</button>
+          <button type="button" class="tab-btn" data-resp-tab="raw" role="tab" aria-selected="false">Raw</button>
+          <button type="button" class="tab-btn" data-resp-tab="headers" role="tab" aria-selected="false">Headers</button>
+          <button type="button" class="tab-btn" data-resp-tab="results" role="tab" aria-selected="false">Results</button>
+          <span id="test-summary" class="test-summary"></span>
+        </div>
+
+        <div id="response-placeholder" class="response-placeholder">
+          Execute a request to see its response here.
+        </div>
+
+        <pre id="resp-pretty" class="resp-body hidden"></pre>
+        <pre id="resp-raw" class="resp-body hidden"></pre>
+        <div id="resp-headers" class="resp-headers hidden"></div>
+        <div id="resp-results" class="resp-results hidden"></div>
+      </section>
+    </main>
+  </div>
+
+  <!-- ======================================================= -->
+  <!-- Save request modal                                      -->
+  <!-- ======================================================= -->
+  <div id="save-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="save-modal-title">
+    <div class="modal-card">
+      <h2 id="save-modal-title">Save request</h2>
+      <label for="save-request-name">Request name</label>
+      <input id="save-request-name" type="text" placeholder="Get users">
+      <label for="save-collection-select">Collection</label>
+      <select id="save-collection-select"></select>
+      <p class="muted small">Secrets (tokens, passwords, API keys) are stripped before saving.</p>
+      <div class="modal-actions">
+        <button id="save-modal-cancel" type="button" class="btn btn-ghost">Cancel</button>
+        <button id="save-modal-confirm" type="button" class="btn btn-primary">Save</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================================================= -->
+  <!-- Environment manager modal                               -->
+  <!-- ======================================================= -->
+  <div id="environment-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="environment-modal-title">
+    <div class="modal-card modal-wide">
+      <h2 id="environment-modal-title">Environments</h2>
+
+      <div class="env-layout">
+        <div class="env-list-col">
+          <button id="env-new-btn" type="button" class="btn btn-ghost btn-block">+ New environment</button>
+          <div id="env-list" class="side-list"></div>
+        </div>
+
+        <div class="env-edit-col">
+          <label for="env-name">Environment name</label>
+          <input id="env-name" type="text" placeholder="Development">
+
+          <div class="env-vars-head">
+            <span>Variables</span>
+            <button id="env-add-var-btn" type="button" class="btn btn-mini">+ Add variable</button>
+          </div>
+          <div id="env-var-rows" class="kv-rows"></div>
+
+          <p class="muted small">
+            Secret values are never stored: they are entered again in the main window when a request runs.
+          </p>
+
+          <div class="modal-actions">
+            <button id="env-delete-btn" type="button" class="btn btn-danger">Delete</button>
+            <span class="spacer"></span>
+            <button id="env-close-btn" type="button" class="btn btn-ghost">Close</button>
+            <button id="env-save-btn" type="button" class="btn btn-primary">Save environment</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Transient message bar for validation errors and warnings -->
+  <div id="toast" class="toast hidden" role="status"></div>
+
+  <script src="/js/api.js"></script>
+  <script src="/js/assertions.js"></script>
+  <script src="/js/history.js"></script>
+  <script src="/js/collections.js"></script>
+  <script src="/js/environments.js"></script>
+  <script src="/js/app.js"></script>
+</body>
+</html>

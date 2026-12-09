@@ -1,0 +1,38 @@
+# Build output
+target/
+*.class
+
+# Local SQLite databases and side files.
+# The data/ directory itself is kept via data/.gitkeep so a fresh clone
+# has somewhere to create the database.
+data/*
+!data/.gitkeep
+*.db
+*.db-wal
+*.db-shm
+
+# Benchmark by-products (results.json is committed as measured data)
+benchmarks/__pycache__/
+*.pyc
+
+# Personal build notes / prompts (not part of the published project)
+prompt.txt
+
+# IDE / editor files
+.idea/
+*.iml
+.vscode/
+.project
+.classpath
+.settings/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Local environment overrides
+.env
