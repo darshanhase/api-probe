@@ -1,0 +1,2771 @@
+{
+  "generated_at": "2026-12-09T08:17:32Z",
+  "environment": {
+    "os": "Windows-11-10.0.26300-SP0",
+    "cpu": "Intel64 Family 6 Model 165 Stepping 2, GenuineIntel",
+    "cpu_cores": 8,
+    "ram": "7.8 GB",
+    "python": "3.13.6",
+    "java": "java version \"21.0.12.1\" 2026-08-18 LTS",
+    "app_port": 8182,
+    "database": "data/public-validation.db"
+  },
+  "config": {
+    "delay_seconds": 0.5,
+    "warmup_requests": 5,
+    "retries_transport_only": 2,
+    "api_probe_request_timeout_ms": 15000,
+    "concurrency": 1,
+    "history_persistence": "enabled, payload bodies not stored"
+  },
+  "summary": {
+    "requests_total": 61,
+    "requests_skipped": 0,
+    "responses_received": 61,
+    "transport_errors": 0,
+    "execution_success_rate_percent": 100.0,
+    "expected_status_match": 61,
+    "expected_status_match_rate_percent": 100.0,
+    "requests_passed": 61,
+    "request_pass_rate_percent": 100.0,
+    "assertions_total": 138,
+    "assertions_passed": 138,
+    "assertion_pass_rate_percent": 100.0,
+    "latency_ms": {
+      "count": 61,
+      "avg_ms": 291.02,
+      "p95_ms": 357.0,
+      "min_ms": 186.0,
+      "max_ms": 1230.0
+    },
+    "client_round_trip_ms": {
+      "count": 61,
+      "avg_ms": 318.06,
+      "p95_ms": 377.13,
+      "min_ms": 209.08,
+      "max_ms": 1282.53
+    },
+    "status_distribution": {
+      "200": 47,
+      "201": 2,
+      "302": 1,
+      "400": 1,
+      "401": 4,
+      "404": 4,
+      "418": 1,
+      "500": 1
+    }
+  },
+  "providers": {
+    "DummyJSON": {
+      "requests": 21,
+      "responses_received": 21,
+      "requests_passed": 21,
+      "assertions_total": 53,
+      "assertions_passed": 53,
+      "latency_ms": {
+        "count": 21,
+        "avg_ms": 310.24,
+        "p95_ms": 357.0,
+        "min_ms": 210.0,
+        "max_ms": 408.0
+      }
+    },
+    "HTTPBin": {
+      "requests": 25,
+      "responses_received": 25,
+      "requests_passed": 25,
+      "assertions_total": 51,
+      "assertions_passed": 51,
+      "latency_ms": {
+        "count": 25,
+        "avg_ms": 278.76,
+        "p95_ms": 309.0,
+        "min_ms": 219.0,
+        "max_ms": 1230.0
+      }
+    },
+    "JSONPlaceholder": {
+      "requests": 15,
+      "responses_received": 15,
+      "requests_passed": 15,
+      "assertions_total": 34,
+      "assertions_passed": 34,
+      "latency_ms": {
+        "count": 15,
+        "avg_ms": 284.53,
+        "p95_ms": 474.0,
+        "min_ms": 186.0,
+        "max_ms": 474.0
+      }
+    }
+  },
+  "methods": {
+    "DELETE": {
+      "requests": 3,
+      "responses_received": 3,
+      "requests_passed": 3,
+      "assertions_total": 6,
+      "assertions_passed": 6,
+      "latency_ms": {
+        "count": 3,
+        "avg_ms": 291.33,
+        "p95_ms": 341.0,
+        "min_ms": 234.0,
+        "max_ms": 341.0
+      }
+    },
+    "GET": {
+      "requests": 44,
+      "responses_received": 44,
+      "requests_passed": 44,
+      "assertions_total": 103,
+      "assertions_passed": 103,
+      "latency_ms": {
+        "count": 44,
+        "avg_ms": 292.5,
+        "p95_ms": 357.0,
+        "min_ms": 186.0,
+        "max_ms": 1230.0
+      }
+    },
+    "HEAD": {
+      "requests": 3,
+      "responses_received": 3,
+      "requests_passed": 3,
+      "assertions_total": 3,
+      "assertions_passed": 3,
+      "latency_ms": {
+        "count": 3,
+        "avg_ms": 227.33,
+        "p95_ms": 249.0,
+        "min_ms": 210.0,
+        "max_ms": 249.0
+      }
+    },
+    "OPTIONS": {
+      "requests": 1,
+      "responses_received": 1,
+      "requests_passed": 1,
+      "assertions_total": 1,
+      "assertions_passed": 1,
+      "latency_ms": {
+        "count": 1,
+        "avg_ms": 229.0,
+        "p95_ms": 229.0,
+        "min_ms": 229.0,
+        "max_ms": 229.0
+      }
+    },
+    "PATCH": {
+      "requests": 3,
+      "responses_received": 3,
+      "requests_passed": 3,
+      "assertions_total": 6,
+      "assertions_passed": 6,
+      "latency_ms": {
+        "count": 3,
+        "avg_ms": 293.0,
+        "p95_ms": 335.0,
+        "min_ms": 253.0,
+        "max_ms": 335.0
+      }
+    },
+    "POST": {
+      "requests": 4,
+      "responses_received": 4,
+      "requests_passed": 4,
+      "assertions_total": 13,
+      "assertions_passed": 13,
+      "latency_ms": {
+        "count": 4,
+        "avg_ms": 331.25,
+        "p95_ms": 474.0,
+        "min_ms": 239.0,
+        "max_ms": 474.0
+      }
+    },
+    "PUT": {
+      "requests": 3,
+      "responses_received": 3,
+      "requests_passed": 3,
+      "assertions_total": 6,
+      "assertions_passed": 6,
+      "latency_ms": {
+        "count": 3,
+        "avg_ms": 297.67,
+        "p95_ms": 343.0,
+        "min_ms": 264.0,
+        "max_ms": 343.0
+      }
+    }
+  },
+  "assertions": {
+    "BODY_CONTAINS": {
+      "passed": 15,
+      "total": 15
+    },
+    "HEADER_EXISTS": {
+      "passed": 9,
+      "total": 9
+    },
+    "JSON_FIELD_EQUALS": {
+      "passed": 52,
+      "total": 52
+    },
+    "RESPONSE_TIME_BELOW": {
+      "passed": 1,
+      "total": 1
+    },
+    "STATUS_EQUALS": {
+      "passed": 61,
+      "total": 61
+    }
+  },
+  "expected_non_2xx": [
+    {
+      "id": "hb-status-400",
+      "expected_status": 400,
+      "actual_status": 400,
+      "response_received": true,
+      "matched": true,
+      "note": "Expected 4xx, not a transport failure"
+    },
+    {
+      "id": "hb-status-401",
+      "expected_status": 401,
+      "actual_status": 401,
+      "response_received": true,
+      "matched": true,
+      "note": "Expected 4xx"
+    },
+    {
+      "id": "hb-status-404",
+      "expected_status": 404,
+      "actual_status": 404,
+      "response_received": true,
+      "matched": true,
+      "note": "Expected 4xx"
+    },
+    {
+      "id": "hb-status-418",
+      "expected_status": 418,
+      "actual_status": 418,
+      "response_received": true,
+      "matched": true,
+      "note": "Expected 4xx with a body"
+    },
+    {
+      "id": "hb-status-500",
+      "expected_status": 500,
+      "actual_status": 500,
+      "response_received": true,
+      "matched": true,
+      "note": "Expected 5xx response"
+    },
+    {
+      "id": "hb-basic-wrong",
+      "expected_status": 401,
+      "actual_status": 401,
+      "response_received": true,
+      "matched": true,
+      "note": "Expected 401 for wrong Basic credentials"
+    },
+    {
+      "id": "hb-bearer-missing",
+      "expected_status": 401,
+      "actual_status": 401,
+      "response_received": true,
+      "matched": true,
+      "note": "Expected 401 when no bearer token is sent"
+    },
+    {
+      "id": "hb-redirect",
+      "expected_status": 302,
+      "actual_status": 302,
+      "response_received": true,
+      "matched": true,
+      "note": "API Probe does not follow redirects"
+    },
+    {
+      "id": "jp-missing-post",
+      "expected_status": 404,
+      "actual_status": 404,
+      "response_received": true,
+      "matched": true,
+      "note": "Expected 404 for a missing resource"
+    },
+    {
+      "id": "jp-unknown-path",
+      "expected_status": 404,
+      "actual_status": 404,
+      "response_received": true,
+      "matched": true,
+      "note": "Expected 404 for an unknown path"
+    },
+    {
+      "id": "dj-missing-product",
+      "expected_status": 404,
+      "actual_status": 404,
+      "response_received": true,
+      "matched": true,
+      "note": "Expected 404 for a missing resource"
+    },
+    {
+      "id": "dj-auth-me-missing",
+      "expected_status": 401,
+      "actual_status": 401,
+      "response_received": true,
+      "matched": true,
+      "note": "Expected 401 without a token"
+    }
+  ],
+  "tests": [
+    {
+      "id": "hb-get-args-1",
+      "provider": "HTTPBin",
+      "method": "GET",
+      "url": "https://httpbin.org/get",
+      "expected_status": 200,
+      "note": "GET with repeated query parameters",
+      "attempts": 1,
+      "response_received": true,
+      "status": 200,
+      "status_text": "OK",
+      "latency_ms": 223,
+      "round_trip_ms": 284.88,
+      "body_bytes": 250,
+      "content_type": "application/json",
+      "error": null,
+      "expected_match": true,
+      "all_assertions_passed": true,
+      "request_passed": true,
+      "assertions": [
+        {
+          "type": "STATUS_EQUALS",
+          "field": null,
+          "expected": 200,
+          "actual": 200,
+          "passed": true,
+          "message": "PASS - Status code equals 200"
+        },
+        {
+          "type": "JSON_FIELD_EQUALS",
+          "field": "args.foo",
+          "expected": "bar",
+          "actual": "bar",
+          "passed": true,
+          "message": "PASS - Field args.foo equals bar"
+        },
+        {
+          "type": "JSON_FIELD_EQUALS",
+          "field": "args.repeat",
+          "expected": "1",
+          "actual": "1",
+          "passed": true,
+          "message": "PASS - Field args.repeat equals 1"
+        },
+        {
+          "type": "HEADER_EXISTS",
+          "field": null,
+          "expected": "content-type",
+          "actual": "application/json",
+          "passed": true,
+          "message": "PASS - Header content-type exists"
+        }
+      ]
+    },
+    {
+      "id": "hb-get-args-2",
+      "provider": "HTTPBin",
+      "method": "GET",
+      "url": "https://httpbin.org/get",
+      "expected_status": 200,
+      "note": "",
+      "attempts": 1,
+      "response_received": true,
+      "status": 200,
+      "status_text": "OK",
+      "latency_ms": 236,
+      "round_trip_ms": 260.18,
+      "body_bytes": 250,
+      "content_type": "application/json",
+      "error": null,
+      "expected_match": true,
+      "all_assertions_passed": true,
+      "request_passed": true,
+      "assertions": [
+        {
+          "type": "STATUS_EQUALS",
+          "field": null,
+          "expected": 200,
+          "actual": 200,
+          "passed": true,
+          "message": "PASS - Status code equals 200"
+        },
+        {
+          "type": "JSON_FIELD_EQUALS",
+          "field": "args.foo",
+          "expected": "bar",
+          "actual": "bar",
+          "passed": true,
+          "message": "PASS - Field args.foo equals bar"
+        },
+        {
+          "type": "JSON_FIELD_EQUALS",
+          "field": "args.repeat",
+          "expected": "2",
+          "actual": "2",
+          "passed": true,
+          "message": "PASS - Field args.repeat equals 2"
+        }
+      ]
+    },
+    {
+      "id": "hb-headers",
+      "provider": "HTTPBin",
+      "method": "GET",
+      "url": "https://httpbin.org/headers",
+      "expected_status": 200,
+      "note": "Custom request header echoed by the target",
+      "attempts": 1,
+      "response_received": true,
+      "status": 200,
+      "status_text": "OK",
+      "latency_ms": 239,
+      "round_trip_ms": 250.8,
+      "body_bytes": 135,
+      "content_type": "application/json",
+      "error": null,
+      "expected_match": true,
+      "all_assertions_passed": true,
+      "request_passed": true,
+      "assertions": [
+        {
+          "type": "STATUS_EQUALS",
+          "field": null,
+          "expected": 200,
+          "actual": 200,
+          "passed": true,
+          "message": "PASS - Status code equals 200"
+        },
+        {
+          "type": "BODY_CONTAINS",
+          "field": null,
+          "expected": "validation-123",
+          "actual": null,
+          "passed": true,
+          "message": "PASS - Response contains 'validation-123'"
+        },
+        {
+          "type": "HEADER_EXISTS",
+          "field": null,
+          "expected": "content-type",
+          "actual": "application/json",
+          "passed": true,
+          "message": "PASS - Header content-type exists"
+        }
+      ]
+    },
+    {
+      "id": "hb-user-agent",
+      "provider": "HTTPBin",
+      "method": "GET",
+      "url": "https://httpbin.org/user-agent",
+      "expected_status": 200,
+      "note": "",
+      "attempts": 1,
+      "response_received": true,
+      "status": 200,
+      "status_text": "OK",
+      "latency_ms": 257,
+      "round_trip_ms": 283.59,
+      "body_bytes": 49,
+      "content_type": "application/json",
+      "error": null,
+      "expected_match": true,
+      "all_assertions_passed": true,
+      "request_passed": true,
+      "assertions": [
+        {
+          "type": "STATUS_EQUALS",
+          "field": null,
+          "expected": 200,
+          "actual": 200,
+          "passed": true,
+          "message": "PASS - Status code equals 200"
+        },
+        {
+          "type": "BODY_CONTAINS",
+          "field": null,
+          "expected": "user-agent",
+          "actual": null,
+          "passed": true,
+          "message": "PASS - Response contains 'user-agent'"
+        },
+        {
+          "type": "HEADER_EXISTS",
+          "field": null,
+          "expected": "content-type",
+          "actual": "application/json",
+          "passed": true,
+          "message": "PASS - Header content-type exists"
+        }
+      ]
+    },
+    {
+      "id": "hb-json",
+      "provider": "HTTPBin",
+      "method": "GET",
+      "url": "https://httpbin.org/json",
+      "expected_status": 200,
+      "note": "",
+      "attempts": 1,
+      "response_received": true,
+      "status": 200,
+      "status_text": "OK",
+      "latency_ms": 232,
+      "round_trip_ms": 270.11,
+      "body_bytes": 429,
+      "content_type": "application/json",
+      "error": null,
+      "expected_match": true,
+      "all_assertions_passed": true,
+      "request_passed": true,
+      "assertions": [
+        {
+          "type": "STATUS_EQUALS",
+          "field": null,
+          "expected": 200,
+          "actual": 200,
+          "passed": true,
+          "message": "PASS - Status code equals 200"
+        },
+        {
+          "type": "JSON_FIELD_EQUALS",
+          "field": "slideshow.author",
+          "expected": "Yours Truly",
+          "actual": "Yours Truly",
+          "passed": true,
+          "message": "PASS - Field slideshow.author equals Yours Truly"
+        }
+      ]
+    },
+    {
+      "id": "hb-status-200",
+      "provider": "HTTPBin",
+      "method": "GET",
+      "url": "https://httpbin.org/status/200",
+      "expected_status": 200,
+      "note": "",
+      "attempts": 1,
+      "response_received": true,
+      "status": 200,
+      "status_text": "OK",
+      "latency_ms": 233,
+      "round_trip_ms": 278.01,
+      "body_bytes": 0,
+      "content_type": "text/html; charset=utf-8",
+      "error": null,
+      "expected_match": true,
+      "all_assertions_passed": true,
+      "request_passed": true,
+      "assertions": [
+        {
+          "type": "STATUS_EQUALS",
+          "field": null,
+          "expected": 200,
+          "actual": 200,
+          "passed": true,
+          "message": "PASS - Status code equals 200"
+        }
+      ]
+    },
+    {
+      "id": "hb-status-400",
+      "provider": "HTTPBin",
+      "method": "GET",
+      "url": "https://httpbin.org/status/400",
+      "expected_status": 400,
+      "note": "Expected 4xx, not a transport failure",
+      "attempts": 1,
+      "response_received": true,
+      "status": 400,
+      "status_text": "Bad Request",
+      "latency_ms": 229,
+      "round_trip_ms": 262.25,
+      "body_bytes": 0,
+      "content_type": "text/html; charset=utf-8",
+      "error": null,
+      "expected_match": true,
+      "all_assertions_passed": true,
+      "request_passed": true,
+      "assertions": [
+        {
+          "type": "STATUS_EQUALS",
+          "field": null,
+          "expected": 400,
+          "actual": 400,
+          "passed": true,
+          "message": "PASS - Status code equals 400"
+        }
+      ]
+    },
+    {
+      "id": "hb-status-401",
+      "provider": "HTTPBin",
+      "method": "GET",
+      "url": "https://httpbin.org/status/401",
+      "expected_status": 401,
+      "note": "Expected 4xx",
+      "attempts": 1,
+      "response_received": true,
+      "status": 401,
+      "status_text": "Unauthorized",
+      "latency_ms": 227,
+      "round_trip_ms": 244.38,
+      "body_bytes": 0,
+      "content_type": null,
+      "error": null,
+      "expected_match": true,
+      "all_assertions_passed": true,
+      "request_passed": true,
+      "assertions": [
+        {
+          "type": "STATUS_EQUALS",
+          "field": null,
+          "expected": 401,
+          "actual": 401,
+          "passed": true,
+          "message": "PASS - Status code equals 401"
+        }
+      ]
+    },
+    {
+      "id": "hb-status-404",
+      "provider": "HTTPBin",
+      "method": "GET",
+      "url": "https://httpbin.org/status/404",
+      "expected_status": 404,
+      "note": "Expected 4xx",
+      "attempts": 1,
+      "response_received": true,
+      "status": 404,
+      "status_text": "Not Found",
+      "latency_ms": 219,
+      "round_trip_ms": 236.05,
+      "body_bytes": 0,
+      "content_type": "text/html; charset=utf-8",
+      "error": null,
+      "expected_match": true,
+      "all_assertions_passed": true,
+      "request_passed": true,
+      "assertions": [
+        {
+          "type": "STATUS_EQUALS",
+          "field": null,
+          "expected": 404,
+          "actual": 404,
+          "passed": true,
+          "message": "PASS - Status code equals 404"
+        }
+      ]
+    },
+    {
+      "id": "hb-status-418",
+      "provider": "HTTPBin",
+      "method": "GET",
+      "url": "https://httpbin.org/status/418",
+      "expected_status": 418,
+      "note": "Expected 4xx with a body",
+      "attempts": 1,
+      "response_received": true,
+      "status": 418,
+      "status_text": "I'm a teapot",
+      "latency_ms": 229,
+      "round_trip_ms": 245.25,
+      "body_bytes": 135,
+      "content_type": null,
+      "error": null,
+      "expected_match": true,
+      "all_assertions_passed": true,
+      "request_passed": true,
+      "assertions": [
+        {
+          "type": "STATUS_EQUALS",
+          "field": null,
+          "expected": 418,
+          "actual": 418,
+          "passed": true,
+          "message": "PASS - Status code equals 418"
+        },
+        {
+          "type": "BODY_CONTAINS",
+          "field": null,
+          "expected": "teapot",
+          "actual": null,
+          "passed": true,
+          "message": "PASS - Response contains 'teapot'"
+        }
+      ]
+    },
+    {
+      "id": "hb-status-500",
+      "provider": "HTTPBin",
+      "method": "GET",
+      "url": "https://httpbin.org/status/500",
+      "expected_status": 500,
+      "note": "Expected 5xx response",
+      "attempts": 1,
+      "response_received": true,
+      "status": 500,
+      "status_text": "Internal Server Error",
+      "latency_ms": 237,
+      "round_trip_ms": 249.88,
+      "body_bytes": 0,
+      "content_type": "text/html; charset=utf-8",
+      "error": null,
+      "expected_match": true,
+      "all_assertions_passed": true,
+      "request_passed": true,
+      "assertions": [
+        {
+          "type": "STATUS_EQUALS",
+          "field": null,
+          "expected": 500,
+          "actual": 500,
+          "passed": true,
+          "message": "PASS - Status code equals 500"
+        }
+      ]
+    },
+    {
+      "id": "hb-post",
+      "provider": "HTTPBin",
+      "method": "POST",
+      "url": "https://httpbin.org/post",
+      "expected_status": 200,
+      "note": "JSON body round-trip",
+      "attempts": 1,
+      "response_received": true,
+      "status": 200,
+      "status_text": "OK",
+      "latency_ms": 239,
+      "round_trip_ms": 259.83,
+      "body_bytes": 405,
+      "content_type": "application/json",
+      "error": null,
+      "expected_match": true,
+      "all_assertions_passed": true,
+      "request_passed": true,
+      "assertions": [
+        {
+          "type": "STATUS_EQUALS",
+          "field": null,
+          "expected": 200,
+          "actual": 200,
+          "passed": true,
+          "message": "PASS - Status code equals 200"
+        },
+        {
+          "type": "JSON_FIELD_EQUALS",
+          "field": "json.name",
+          "expected": "api-probe",
+          "actual": "api-probe",
+          "passed": true,
+          "message": "PASS - Field json.name equals api-probe"
+        },
+        {
+          "type": "JSON_FIELD_EQUALS",
+          "field": "json.value",
+          "expected": 42,
+          "actual": 42,
+          "passed": true,
+          "message": "PASS - Field json.value equals 42"
+        },
+        {
+          "type": "JSON_FIELD_EQUALS",
+          "field": "method",
+          "expected": "POST",
+          "actual": "POST",
+          "passed": true,
+          "message": "PASS - Field method equals POST"
+        }
+      ]
+    },
+    {
+      "id": "hb-put",
+      "provider": "HTTPBin",
+      "method": "PUT",
+      "url": "https://httpbin.org/put",
+      "expected_status": 200,
+      "note": "",
+      "attempts": 1,
+      "response_received": true,
+      "status": 200,
+      "status_text": "OK",
+      "latency_ms": 264,
+      "round_trip_ms": 301.65,
+      "body_bytes": 371,
+      "content_type": "application/json",
+      "error": null,
+      "expected_match": true,
+      "all_assertions_passed": true,
+      "request_passed": true,
+      "assertions": [
+        {
+          "type": "STATUS_EQUALS",
+          "field": null,
+          "expected": 200,
+          "actual": 200,
+          "passed": true,
+          "message": "PASS - Status code equals 200"
+        },
+        {
+          "type": "JSON_FIELD_EQUALS",
+          "field": "method",
+          "expected": "PUT",
+          "actual": "PUT",
+          "passed": true,
+          "message": "PASS - Field method equals PUT"
+        }
+      ]
+    },
+    {
+      "id": "hb-patch",
+      "provider": "HTTPBin",
+      "method": "PATCH",
+      "url": "https://httpbin.org/patch",
+      "expected_status": 200,
+      "note": "",
+      "attempts": 1,
+      "response_received": true,
+      "status": 200,
+      "status_text": "OK",
+      "latency_ms": 253,
+      "round_trip_ms": 273.44,
+      "body_bytes": 375,
+      "content_type": "application/json",
+      "error": null,
+      "expected_match": true,
+      "all_assertions_passed": true,
+      "request_passed": true,
+      "assertions": [
+        {
+          "type": "STATUS_EQUALS",
+          "field": null,
+          "expected": 200,
+          "actual": 200,
+          "passed": true,
+          "message": "PASS - Status code equals 200"
+        },
+        {
+          "type": "JSON_FIELD_EQUALS",
+          "field": "method",
+          "expected": "PATCH",
+          "actual": "PATCH",
+          "passed": true,
+          "message": "PASS - Field method equals PATCH"
+        }
+      ]
+    },
+    {
+      "id": "hb-delete",
+      "provider": "HTTPBin",
+      "method": "DELETE",
+      "url": "https://httpbin.org/delete",
+      "expected_status": 200,
+      "note": "",
+      "attempts": 1,
+      "response_received": true,
+      "status": 200,
+      "status_text": "OK",
+      "latency_ms": 234,
+      "round_trip_ms": 282.89,
+      "body_bytes": 377,
+      "content_type": "application/json",
+      "error": null,
+      "expected_match": true,
+      "all_assertions_passed": true,
+      "request_passed": true,
+      "assertions": [
+        {
+          "type": "STATUS_EQUALS",
+          "field": null,
+          "expected": 200,
+          "actual": 200,
+          "passed": true,
+          "message": "PASS - Status code equals 200"
+        },
+        {
+          "type": "JSON_FIELD_EQUALS",
+          "field": "method",
+          "expected": "DELETE",
+          "actual": "DELETE",
+          "passed": true,
+          "message": "PASS - Field method equals DELETE"
+        }
+      ]
+    },
+    {
+      "id": "hb-head",
+      "provider": "HTTPBin",
+      "method": "HEAD",
+      "url": "https://httpbin.org/status/200",
+      "expected_status": 200,
+      "note": "HEAD has no response body",
+      "attempts": 1,
+      "response_received": true,
+      "status": 200,
+      "status_text": "OK",
+      "latency_ms": 223,
+      "round_trip_ms": 247.3,
+      "body_bytes": 0,
+      "content_type": "text/html; charset=utf-8",
+      "error": null,
+      "expected_match": true,
+      "all_assertions_passed": true,
+      "request_passed": true,
+      "assertions": [
+        {
+          "type": "STATUS_EQUALS",
+          "field": null,
+          "expected": 200,
+          "actual": 200,
+          "passed": true,
+          "message": "PASS - Status code equals 200"
+        }
+      ]
+    },
+    {
+      "id": "hb-options",
+      "provider": "HTTPBin",
+      "method": "OPTIONS",
+      "url": "https://httpbin.org/anything",
+      "expected_status": 200,
+      "note": "",
+      "attempts": 1,
+      "response_received": true,
+      "status": 200,
+      "status_text": "OK",
+      "latency_ms": 229,
+      "round_trip_ms": 240.73,
+      "body_bytes": 0,
+      "content_type": "text/html; charset=utf-8",
+      "error": null,
+      "expected_match": true,
+      "all_assertions_passed": true,
+      "request_passed": true,
+      "assertions": [
+        {
+          "type": "STATUS_EQUALS",
+          "field": null,
+          "expected": 200,
+          "actual": 200,
+          "passed": true,
+          "message": "PASS - Status code equals 200"
+        }
+      ]
+    },
+    {
+      "id": "hb-basic-ok",
+      "provider": "HTTPBin",
+      "method": "GET",
+      "url": "https://httpbin.org/basic-auth/alice/secret",
+      "expected_status": 200,
+      "note": "Basic authentication success",
+      "attempts": 1,
+      "response_received": true,
+      "status": 200,
+      "status_text": "OK",
+      "latency_ms": 233,
+      "round_trip_ms": 267.31,
+      "body_bytes": 69,
+      "content_type": "application/json",
+      "error": null,
+      "expected_match": true,
+      "all_assertions_passed": true,
+      "request_passed": true,
+      "assertions": [
+        {
+          "type": "STATUS_EQUALS",
+          "field": null,
+          "expected": 200,
+          "actual": 200,
+          "passed": true,
+          "message": "PASS - Status code equals 200"
+        },
+        {
+          "type": "JSON_FIELD_EQUALS",
+          "field": "authenticated",
+          "expected": true,
+          "actual": true,
+          "passed": true,
+          "message": "PASS - Field authenticated equals true"
+        },
+        {
+          "type": "JSON_FIELD_EQUALS",
+          "field": "user",
+          "expected": "alice",
+          "actual": "alice",
+          "passed": true,
+          "message": "PASS - Field user equals alice"
+        }
+      ]
+    },
+    {
+      "id": "hb-basic-wrong",
+      "provider": "HTTPBin",
+      "method": "GET",
+      "url": "https://httpbin.org/basic-auth/alice/secret",
+      "expected_status": 401,
+      "note": "Expected 401 for wrong Basic credentials",
+      "attempts": 1,
+      "response_received": true,
+      "status": 401,
+      "status_text": "Unauthorized",
+      "latency_ms": 228,
+      "round_trip_ms": 247.49,
+      "body_bytes": 0,
+      "content_type": null,
+      "error": null,
+      "expected_match": true,
+      "all_assertions_passed": true,
+      "request_passed": true,
+      "assertions": [
+        {
+          "type": "STATUS_EQUALS",
+          "field": null,
+          "expected": 401,
+          "actual": 401,
+          "passed": true,
+          "message": "PASS - Status code equals 401"
+        }
+      ]
+    },
+    {
+      "id": "hb-bearer-ok",
+      "provider": "HTTPBin",
+      "method": "GET",
+      "url": "https://httpbin.org/bearer",
+      "expected_status": 200,
+      "note": "Bearer authentication success",
+      "attempts": 1,
+      "response_received": true,
+      "status": 200,
+      "status_text": "OK",
+      "latency_ms": 229,
+      "round_trip_ms": 278.69,
+      "body_bytes": 63,
+      "content_type": "application/json",
+      "error": null,
+      "expected_match": true,
+      "all_assertions_passed": true,
+      "request_passed": true,
+      "assertions": [
+        {
+          "type": "STATUS_EQUALS",
+          "field": null,
+          "expected": 200,
+          "actual": 200,
+          "passed": true,
+          "message": "PASS - Status code equals 200"
+        },
+        {
+          "type": "JSON_FIELD_EQUALS",
+          "field": "authenticated",
+          "expected": true,
+          "actual": true,
+          "passed": true,
+          "message": "PASS - Field authenticated equals true"
+        },
+        {
+          "type": "JSON_FIELD_EQUALS",
+          "field": "token",
+          "expected": "validation-token-123",
+          "actual": "validation-token-123",
+          "passed": true,
+          "message": "PASS - Field token equals validation-token-123"
+        }
+      ]
+    },
+    {
+      "id": "hb-bearer-missing",
+      "provider": "HTTPBin",
+      "method": "GET",
+      "url": "https://httpbin.org/bearer",
+      "expected_status": 401,
+      "note": "Expected 401 when no bearer token is sent",
+      "attempts": 1,
+      "response_received": true,
+      "status": 401,
+      "status_text": "Unauthorized",
+      "latency_ms": 309,
+      "round_trip_ms": 327.4,
+      "body_bytes": 0,
+      "content_type": "text/html; charset=utf-8",
+      "error": null,
+      "expected_match": true,
+      "all_assertions_passed": true,
+      "request_passed": true,
+      "assertions": [
+        {
+          "type": "STATUS_EQUALS",
+          "field": null,
+          "expected": 401,
+          "actual": 401,
+          "passed": true,
+          "message": "PASS - Status code equals 401"
+        }
+      ]
+    },
+    {
+      "id": "hb-api-key-query",
+      "provider": "HTTPBin",
+      "method": "GET",
+      "url": "https://httpbin.org/get",
+      "expected_status": 200,
+      "note": "API key placed in the query string",
+      "attempts": 1,
+      "response_received": true,
+      "status": 200,
+      "status_text": "OK",
+      "latency_ms": 247,
+      "round_trip_ms": 275.42,
+      "body_bytes": 244,
+      "content_type": "application/json",
+      "error": null,
+      "expected_match": true,
+      "all_assertions_passed": true,
+      "request_passed": true,
+      "assertions": [
+        {
+          "type": "STATUS_EQUALS",
+          "field": null,
+          "expected": 200,
+          "actual": 200,
+          "passed": true,
+          "message": "PASS - Status code equals 200"
+        },
+        {
+          "type": "JSON_FIELD_EQUALS",
+          "field": "args.api_key",
+          "expected": "secret-123",
+          "actual": "secret-123",
+          "passed": true,
+          "message": "PASS - Field args.api_key equals secret-123"
+        }
+      ]
+    },
+    {
+      "id": "hb-redirect",
+      "provider": "HTTPBin",
+      "method": "GET",
+      "url": "https://httpbin.org/redirect/1",
+      "expected_status": 302,
+      "note": "API Probe does not follow redirects",
+      "attempts": 1,
+      "response_received": true,
+      "status": 302,
+      "status_text": "Found",
+      "latency_ms": 261,
+      "round_trip_ms": 278.57,
+      "body_bytes": 215,
+      "content_type": "text/html; charset=utf-8",
+      "error": null,
+      "expected_match": true,
+      "all_assertions_passed": true,
+      "request_passed": true,
+      "assertions": [
+        {
+          "type": "STATUS_EQUALS",
+          "field": null,
+          "expected": 302,
+          "actual": 302,
+          "passed": true,
+          "message": "PASS - Status code equals 302"
+        },
+        {
+          "type": "HEADER_EXISTS",
+          "field": null,
+          "expected": "location",
+          "actual": "/get",
+          "passed": true,
+          "message": "PASS - Header location exists"
+        }
+      ]
+    },
+    {
+      "id": "hb-delay",
+      "provider": "HTTPBin",
+      "method": "GET",
+      "url": "https://httpbin.org/delay/1",
+      "expected_status": 200,
+      "note": "One-second target delay; response-time assertion",
+      "attempts": 1,
+      "response_received": true,
+      "status": 200,
+      "status_text": "OK",
+      "latency_ms": 1230,
+      "round_trip_ms": 1282.53,
+      "body_bytes": 257,
+      "content_type": "application/json",
+      "error": null,
+      "expected_match": true,
+      "all_assertions_passed": true,
+      "request_passed": true,
+      "assertions": [
+        {
+          "type": "STATUS_EQUALS",
+          "field": null,
+          "expected": 200,
+          "actual": 200,
+          "passed": true,
+          "message": "PASS - Status code equals 200"
+        },
+        {
+          "type": "RESPONSE_TIME_BELOW",
+          "field": null,
+          "expected": 10000,
+          "actual": 1230,
+          "passed": true,
+          "message": "PASS - Response time below 10000 ms"
+        }
+      ]
+    },
+    {
+      "id": "hb-response-headers",
+      "provider": "HTTPBin",
+      "method": "GET",
+      "url": "https://httpbin.org/response-headers",
+      "expected_status": 200,
+      "note": "Target sets a custom response header",
+      "attempts": 1,
+      "response_received": true,
+      "status": 200,
+      "status_text": "OK",
+      "latency_ms": 229,
+      "round_trip_ms": 236.27,
+      "body_bytes": 95,
+      "content_type": "application/json",
+      "error": null,
+      "expected_match": true,
+      "all_assertions_passed": true,
+      "request_passed": true,
+      "assertions": [
+        {
+          "type": "STATUS_EQUALS",
+          "field": null,
+          "expected": 200,
+          "actual": 200,
+          "passed": true,
+          "message": "PASS - Status code equals 200"
+        },
+        {
+          "type": "HEADER_EXISTS",
+          "field": null,
+          "expected": "X-Validation",
+          "actual": "passed",
+          "passed": true,
+          "message": "PASS - Header X-Validation exists"
+        },
+        {
+          "type": "JSON_FIELD_EQUALS",
+          "field": "X-Validation",
+          "expected": "passed",
+          "actual": "passed",
+          "passed": true,
+          "message": "PASS - Field X-Validation equals passed"
+        }
+      ]
+    },
+    {
+      "id": "jp-post-1",
+      "provider": "JSONPlaceholder",
+      "method": "GET",
+      "url": "https://jsonplaceholder.typicode.com/posts/1",
+      "expected_status": 200,
+      "note": "",
+      "attempts": 1,
+      "response_received": true,
+      "status": 200,
+      "status_text": "OK",
+      "latency_ms": 294,
+      "round_trip_ms": 309.95,
+      "body_bytes": 292,
+      "content_type": "application/json; charset=utf-8",
+      "error": null,
+      "expected_match": true,
+      "all_assertions_passed": true,
+      "request_passed": true,
+      "assertions": [
+        {
+          "type": "STATUS_EQUALS",
+          "field": null,
+          "expected": 200,
+          "actual": 200,
+          "passed": true,
+          "message": "PASS - Status code equals 200"
+        },
+        {
+          "type": "JSON_FIELD_EQUALS",
+          "field": "userId",
+          "expected": 1,
+          "actual": 1,
+          "passed": true,
+          "message": "PASS - Field userId equals 1"
+        },
+        {
+          "type": "JSON_FIELD_EQUALS",
+          "field": "id",
+          "expected": 1,
+          "actual": 1,
+          "passed": true,
+          "message": "PASS - Field id equals 1"
+        },
+        {
+          "type": "HEADER_EXISTS",
+          "field": null,
+          "expected": "content-type",
+          "actual": "application/json; charset=utf-8",
+          "passed": true,
+          "message": "PASS - Header content-type exists"
+        }
+      ]
+    },
+    {
+      "id": "jp-posts",
+      "provider": "JSONPlaceholder",
+      "method": "GET",
+      "url": "https://jsonplaceholder.typicode.com/posts",
+      "expected_status": 200,
+      "note": "",
+      "attempts": 1,
+      "response_received": true,
+      "status": 200,
+      "status_text": "OK",
+      "latency_ms": 324,
+      "round_trip_ms": 364.23,
+      "body_bytes": 27520,
+      "content_type": "application/json; charset=utf-8",
+      "error": null,
+      "expected_match": true,
+      "all_assertions_passed": true,
+      "request_passed": true,
+      "assertions": [
+        {
+          "type": "STATUS_EQUALS",
+          "field": null,
+          "expected": 200,
+          "actual": 200,
+          "passed": true,
+          "message": "PASS - Status code equals 200"
+        },
+        {
+          "type": "BODY_CONTAINS",
+          "field": null,
+          "expected": "userId",
+          "actual": null,
+          "passed": true,
+          "message": "PASS - Response contains 'userId'"
+        },
+        {
+          "type": "HEADER_EXISTS",
+          "field": null,
+          "expected": "content-type",
+          "actual": "application/json; charset=utf-8",
+          "passed": true,
+          "message": "PASS - Header content-type exists"
+        }
+      ]
+    },
+    {
+      "id": "jp-posts-filter",
+      "provider": "JSONPlaceholder",
+      "method": "GET",
+      "url": "https://jsonplaceholder.typicode.com/posts",
+      "expected_status": 200,
+      "note": "Query filter reflected in the response",
+      "attempts": 1,
+      "response_received": true,
+      "status": 200,
+      "status_text": "OK",
+      "latency_ms": 186,
+      "round_trip_ms": 228.85,
+      "body_bytes": 2781,
+      "content_type": "application/json; charset=utf-8",
+      "error": null,
+      "expected_match": true,
+      "all_assertions_passed": true,
+      "request_passed": true,
+      "assertions": [
+        {
+          "type": "STATUS_EQUALS",
+          "field": null,
+          "expected": 200,
+          "actual": 200,
+          "passed": true,
+          "message": "PASS - Status code equals 200"
+        },
+        {
+          "type": "BODY_CONTAINS",
+          "field": null,
+          "expected": "\"userId\": 2",
+          "actual": null,
+          "passed": true,
+          "message": "PASS - Response contains '\"userId\": 2'"
+        }
+      ]
+    },
+    {
+      "id": "jp-comments-filter",
+      "provider": "JSONPlaceholder",
+      "method": "GET",
+      "url": "https://jsonplaceholder.typicode.com/comments",
+      "expected_status": 200,
+      "note": "",
+      "attempts": 1,
+      "response_received": true,
+      "status": 200,
+      "status_text": "OK",
+      "latency_ms": 202,
+      "round_trip_ms": 209.08,
+      "body_bytes": 1510,
+      "content_type": "application/json; charset=utf-8",
+      "error": null,
+      "expected_match": true,
+      "all_assertions_passed": true,
+      "request_passed": true,
+      "assertions": [
+        {
+          "type": "STATUS_EQUALS",
+          "field": null,
+          "expected": 200,
+          "actual": 200,
+          "passed": true,
+          "message": "PASS - Status code equals 200"
+        },
+        {
+          "type": "BODY_CONTAINS",
+          "field": null,
+          "expected": "\"postId\": 1",
+          "actual": null,
+          "passed": true,
+          "message": "PASS - Response contains '\"postId\": 1'"
+        }
+      ]
+    },
+    {
+      "id": "jp-user-1",
+      "provider": "JSONPlaceholder",
+      "method": "GET",
+      "url": "https://jsonplaceholder.typicode.com/users/1",
+      "expected_status": 200,
+      "note": "",
+      "attempts": 1,
+      "response_received": true,
+      "status": 200,
+      "status_text": "OK",
+      "latency_ms": 257,
+      "round_trip_ms": 264.42,
+      "body_bytes": 509,
+      "content_type": "application/json; charset=utf-8",
+      "error": null,
+      "expected_match": true,
+      "all_assertions_passed": true,
+      "request_passed": true,
+      "assertions": [
+        {
+          "type": "STATUS_EQUALS",
+          "field": null,
+          "expected": 200,
+          "actual": 200,
+          "passed": true,
+          "message": "PASS - Status code equals 200"
+        },
+        {
+          "type": "JSON_FIELD_EQUALS",
+          "field": "username",
+          "expected": "Bret",
+          "actual": "Bret",
+          "passed": true,
+          "message": "PASS - Field username equals Bret"
+        },
+        {
+          "type": "JSON_FIELD_EQUALS",
+          "field": "id",
+          "expected": 1,
+          "actual": 1,
+          "passed": true,
+          "message": "PASS - Field id equals 1"
+        }
+      ]
+    },
+    {
+      "id": "jp-album-1",
+      "provider": "JSONPlaceholder",
+      "method": "GET",
+      "url": "https://jsonplaceholder.typicode.com/albums/1",
+      "expected_status": 200,
+      "note": "",
+      "attempts": 1,
+      "response_received": true,
+      "status": 200,
+      "status_text": "OK",
+      "latency_ms": 263,
+      "round_trip_ms": 303.15,
+      "body_bytes": 64,
+      "content_type": "application/json; charset=utf-8",
+      "error": null,
+      "expected_match": true,
+      "all_assertions_passed": true,
+      "request_passed": true,
+      "assertions": [
+        {
+          "type": "STATUS_EQUALS",
+          "field": null,
+          "expected": 200,
+          "actual": 200,
+          "passed": true,
+          "message": "PASS - Status code equals 200"
+        },
+        {
+          "type": "JSON_FIELD_EQUALS",
+          "field": "id",
+          "expected": 1,
+          "actual": 1,
+          "passed": true,
+          "message": "PASS - Field id equals 1"
+        },
+        {
+          "type": "JSON_FIELD_EQUALS",
+          "field": "userId",
+          "expected": 1,
+          "actual": 1,
+          "passed": true,
+          "message": "PASS - Field userId equals 1"
+        }
+      ]
+    },
+    {
+      "id": "jp-photo-1",
+      "provider": "JSONPlaceholder",
+      "method": "GET",
+      "url": "https://jsonplaceholder.typicode.com/photos/1",
+      "expected_status": 200,
+      "note": "",
+      "attempts": 1,
+      "response_received": true,
+      "status": 200,
+      "status_text": "OK",
+      "latency_ms": 266,
+      "round_trip_ms": 282.9,
+      "body_bytes": 193,
+      "content_type": "application/json; charset=utf-8",
+      "error": null,
+      "expected_match": true,
+      "all_assertions_passed": true,
+      "request_passed": true,
+      "assertions": [
+        {
+          "type": "STATUS_EQUALS",
+          "field": null,
+          "expected": 200,
+          "actual": 200,
+          "passed": true,
+          "message": "PASS - Status code equals 200"
+        },
+        {
+          "type": "JSON_FIELD_EQUALS",
+          "field": "id",
+          "expected": 1,
+          "actual": 1,
+          "passed": true,
+          "message": "PASS - Field id equals 1"
+        },
+        {
+          "type": "JSON_FIELD_EQUALS",
+          "field": "albumId",
+          "expected": 1,
+          "actual": 1,
+          "passed": true,
+          "message": "PASS - Field albumId equals 1"
+        }
+      ]
+    },
+    {
+      "id": "jp-todo-1",
+      "provider": "JSONPlaceholder",
+      "method": "GET",
+      "url": "https://jsonplaceholder.typicode.com/todos/1",
+      "expected_status": 200,
+      "note": "",
+      "attempts": 1,
+      "response_received": true,
+      "status": 200,
+      "status_text": "OK",
+      "latency_ms": 216,
+      "round_trip_ms": 235.07,
+      "body_bytes": 83,
+      "content_type": "application/json; charset=utf-8",
+      "error": null,
+      "expected_match": true,
+      "all_assertions_passed": true,
+      "request_passed": true,
+      "assertions": [
+        {
+          "type": "STATUS_EQUALS",
+          "field": null,
+          "expected": 200,
+          "actual": 200,
+          "passed": true,
+          "message": "PASS - Status code equals 200"
+        },
+        {
+          "type": "JSON_FIELD_EQUALS",
+          "field": "id",
+          "expected": 1,
+          "actual": 1,
+          "passed": true,
+          "message": "PASS - Field id equals 1"
+        },
+        {
+          "type": "JSON_FIELD_EQUALS",
+          "field": "completed",
+          "expected": false,
+          "actual": false,
+          "passed": true,
+          "message": "PASS - Field completed equals false"
+        }
+      ]
+    },
+    {
+      "id": "jp-create",
+      "provider": "JSONPlaceholder",
+      "method": "POST",
+      "url": "https://jsonplaceholder.typicode.com/posts",
+      "expected_status": 201,
+      "note": "Create returns 201",
+      "attempts": 1,
+      "response_received": true,
+      "status": 201,
+      "status_text": "Created",
+      "latency_ms": 474,
+      "round_trip_ms": 498.83,
+      "body_bytes": 78,
+      "content_type": "application/json; charset=utf-8",
+      "error": null,
+      "expected_match": true,
+      "all_assertions_passed": true,
+      "request_passed": true,
+      "assertions": [
+        {
+          "type": "STATUS_EQUALS",
+          "field": null,
+          "expected": 201,
+          "actual": 201,
+          "passed": true,
+          "message": "PASS - Status code equals 201"
+        },
+        {
+          "type": "JSON_FIELD_EQUALS",
+          "field": "title",
+          "expected": "api-probe",
+          "actual": "api-probe",
+          "passed": true,
+          "message": "PASS - Field title equals api-probe"
+        },
+        {
+          "type": "JSON_FIELD_EQUALS",
+          "field": "userId",
+          "expected": 1,
+          "actual": 1,
+          "passed": true,
+          "message": "PASS - Field userId equals 1"
+        }
+      ]
+    },
+    {
+      "id": "jp-put",
+      "provider": "JSONPlaceholder",
+      "method": "PUT",
+      "url": "https://jsonplaceholder.typicode.com/posts/1",
+      "expected_status": 200,
+      "note": "",
+      "attempts": 1,
+      "response_received": true,
+      "status": 200,
+      "status_text": "OK",
+      "latency_ms": 343,
+      "round_trip_ms": 369.75,
+      "body_bytes": 74,
+      "content_type": "application/json; charset=utf-8",
+      "error": null,
+      "expected_match": true,
+      "all_assertions_passed": true,
+      "request_passed": true,
+      "assertions": [
+        {
+          "type": "STATUS_EQUALS",
+          "field": null,
+          "expected": 200,
+          "actual": 200,
+          "passed": true,
+          "message": "PASS - Status code equals 200"
+        },
+        {
+          "type": "JSON_FIELD_EQUALS",
+          "field": "title",
+          "expected": "updated",
+          "actual": "updated",
+          "passed": true,
+          "message": "PASS - Field title equals updated"
+        }
+      ]
+    },
+    {
+      "id": "jp-patch",
+      "provider": "JSONPlaceholder",
+      "method": "PATCH",
+      "url": "https://jsonplaceholder.typicode.com/posts/1",
+      "expected_status": 200,
+      "note": "",
+      "attempts": 1,
+      "response_received": true,
+      "status": 200,
+      "status_text": "OK",
+      "latency_ms": 335,
+      "round_trip_ms": 364.61,
+      "body_bytes": 225,
+      "content_type": "application/json; charset=utf-8",
+      "error": null,
+      "expected_match": true,
+      "all_assertions_passed": true,
+      "request_passed": true,
+      "assertions": [
+        {
+          "type": "STATUS_EQUALS",
+          "field": null,
+          "expected": 200,
+          "actual": 200,
+          "passed": true,
+          "message": "PASS - Status code equals 200"
+        },
+        {
+          "type": "JSON_FIELD_EQUALS",
+          "field": "title",
+          "expected": "patched",
+          "actual": "patched",
+          "passed": true,
+          "message": "PASS - Field title equals patched"
+        }
+      ]
+    },
+    {
+      "id": "jp-delete",
+      "provider": "JSONPlaceholder",
+      "method": "DELETE",
+      "url": "https://jsonplaceholder.typicode.com/posts/1",
+      "expected_status": 200,
+      "note": "Demo API returns 200 for delete",
+      "attempts": 1,
+      "response_received": true,
+      "status": 200,
+      "status_text": "OK",
+      "latency_ms": 341,
+      "round_trip_ms": 357.65,
+      "body_bytes": 2,
+      "content_type": "application/json; charset=utf-8",
+      "error": null,
+      "expected_match": true,
+      "all_assertions_passed": true,
+      "request_passed": true,
+      "assertions": [
+        {
+          "type": "STATUS_EQUALS",
+          "field": null,
+          "expected": 200,
+          "actual": 200,
+          "passed": true,
+          "message": "PASS - Status code equals 200"
+        }
+      ]
+    },
+    {
+      "id": "jp-head",
+      "provider": "JSONPlaceholder",
+      "method": "HEAD",
+      "url": "https://jsonplaceholder.typicode.com/posts/1",
+      "expected_status": 200,
+      "note": "",
+      "attempts": 1,
+      "response_received": true,
+      "status": 200,
+      "status_text": "OK",
+      "latency_ms": 249,
+      "round_trip_ms": 272.51,
+      "body_bytes": 0,
+      "content_type": "application/json; charset=utf-8",
+      "error": null,
+      "expected_match": true,
+      "all_assertions_passed": true,
+      "request_passed": true,
+      "assertions": [
+        {
+          "type": "STATUS_EQUALS",
+          "field": null,
+          "expected": 200,
+          "actual": 200,
+          "passed": true,
+          "message": "PASS - Status code equals 200"
+        }
+      ]
+    },
+    {
+      "id": "jp-missing-post",
+      "provider": "JSONPlaceholder",
+      "method": "GET",
+      "url": "https://jsonplaceholder.typicode.com/posts/999999",
+      "expected_status": 404,
+      "note": "Expected 404 for a missing resource",
+      "attempts": 1,
+      "response_received": true,
+      "status": 404,
+      "status_text": "Not Found",
+      "latency_ms": 275,
+      "round_trip_ms": 319.33,
+      "body_bytes": 2,
+      "content_type": "application/json; charset=utf-8",
+      "error": null,
+      "expected_match": true,
+      "all_assertions_passed": true,
+      "request_passed": true,
+      "assertions": [
+        {
+          "type": "STATUS_EQUALS",
+          "field": null,
+          "expected": 404,
+          "actual": 404,
+          "passed": true,
+          "message": "PASS - Status code equals 404"
+        }
+      ]
+    },
+    {
+      "id": "jp-unknown-path",
+      "provider": "JSONPlaceholder",
+      "method": "GET",
+      "url": "https://jsonplaceholder.typicode.com/unknown-path",
+      "expected_status": 404,
+      "note": "Expected 404 for an unknown path",
+      "attempts": 1,
+      "response_received": true,
+      "status": 404,
+      "status_text": "Not Found",
+      "latency_ms": 243,
+      "round_trip_ms": 277.24,
+      "body_bytes": 2,
+      "content_type": "application/json; charset=utf-8",
+      "error": null,
+      "expected_match": true,
+      "all_assertions_passed": true,
+      "request_passed": true,
+      "assertions": [
+        {
+          "type": "STATUS_EQUALS",
+          "field": null,
+          "expected": 404,
+          "actual": 404,
+          "passed": true,
+          "message": "PASS - Status code equals 404"
+        }
+      ]
+    },
+    {
+      "id": "dj-product-1",
+      "provider": "DummyJSON",
+      "method": "GET",
+      "url": "https://dummyjson.com/products/1",
+      "expected_status": 200,
+      "note": "",
+      "attempts": 1,
+      "response_received": true,
+      "status": 200,
+      "status_text": "OK",
+      "latency_ms": 408,
+      "round_trip_ms": 459.3,
+      "body_bytes": 1510,
+      "content_type": "application/json; charset=utf-8",
+      "error": null,
+      "expected_match": true,
+      "all_assertions_passed": true,
+      "request_passed": true,
+      "assertions": [
+        {
+          "type": "STATUS_EQUALS",
+          "field": null,
+          "expected": 200,
+          "actual": 200,
+          "passed": true,
+          "message": "PASS - Status code equals 200"
+        },
+        {
+          "type": "JSON_FIELD_EQUALS",
+          "field": "id",
+          "expected": 1,
+          "actual": 1,
+          "passed": true,
+          "message": "PASS - Field id equals 1"
+        },
+        {
+          "type": "BODY_CONTAINS",
+          "field": null,
+          "expected": "title",
+          "actual": null,
+          "passed": true,
+          "message": "PASS - Response contains 'title'"
+        },
+        {
+          "type": "HEADER_EXISTS",
+          "field": null,
+          "expected": "content-type",
+          "actual": "application/json; charset=utf-8",
+          "passed": true,
+          "message": "PASS - Header content-type exists"
+        }
+      ]
+    },
+    {
+      "id": "dj-products-limit",
+      "provider": "DummyJSON",
+      "method": "GET",
+      "url": "https://dummyjson.com/products",
+      "expected_status": 200,
+      "note": "",
+      "attempts": 1,
+      "response_received": true,
+      "status": 200,
+      "status_text": "OK",
+      "latency_ms": 346,
+      "round_trip_ms": 370.39,
+      "body_bytes": 4543,
+      "content_type": "application/json; charset=utf-8",
+      "error": null,
+      "expected_match": true,
+      "all_assertions_passed": true,
+      "request_passed": true,
+      "assertions": [
+        {
+          "type": "STATUS_EQUALS",
+          "field": null,
+          "expected": 200,
+          "actual": 200,
+          "passed": true,
+          "message": "PASS - Status code equals 200"
+        },
+        {
+          "type": "JSON_FIELD_EQUALS",
+          "field": "limit",
+          "expected": 3,
+          "actual": 3,
+          "passed": true,
+          "message": "PASS - Field limit equals 3"
+        },
+        {
+          "type": "JSON_FIELD_EQUALS",
+          "field": "total",
+          "expected": 194,
+          "actual": 194,
+          "passed": true,
+          "message": "PASS - Field total equals 194"
+        }
+      ]
+    },
+    {
+      "id": "dj-products-search",
+      "provider": "DummyJSON",
+      "method": "GET",
+      "url": "https://dummyjson.com/products/search",
+      "expected_status": 200,
+      "note": "Search with two query parameters",
+      "attempts": 1,
+      "response_received": true,
+      "status": 200,
+      "status_text": "OK",
+      "latency_ms": 324,
+      "round_trip_ms": 335.21,
+      "body_bytes": 4758,
+      "content_type": "application/json; charset=utf-8",
+      "error": null,
+      "expected_match": true,
+      "all_assertions_passed": true,
+      "request_passed": true,
+      "assertions": [
+        {
+          "type": "STATUS_EQUALS",
+          "field": null,
+          "expected": 200,
+          "actual": 200,
+          "passed": true,
+          "message": "PASS - Status code equals 200"
+        },
+        {
+          "type": "JSON_FIELD_EQUALS",
+          "field": "limit",
+          "expected": 3,
+          "actual": 3,
+          "passed": true,
+          "message": "PASS - Field limit equals 3"
+        },
+        {
+          "type": "BODY_CONTAINS",
+          "field": null,
+          "expected": "products",
+          "actual": null,
+          "passed": true,
+          "message": "PASS - Response contains 'products'"
+        }
+      ]
+    },
+    {
+      "id": "dj-product-categories",
+      "provider": "DummyJSON",
+      "method": "GET",
+      "url": "https://dummyjson.com/products/categories",
+      "expected_status": 200,
+      "note": "",
+      "attempts": 1,
+      "response_received": true,
+      "status": 200,
+      "status_text": "OK",
+      "latency_ms": 331,
+      "round_trip_ms": 341.74,
+      "body_bytes": 2512,
+      "content_type": "application/json; charset=utf-8",
+      "error": null,
+      "expected_match": true,
+      "all_assertions_passed": true,
+      "request_passed": true,
+      "assertions": [
+        {
+          "type": "STATUS_EQUALS",
+          "field": null,
+          "expected": 200,
+          "actual": 200,
+          "passed": true,
+          "message": "PASS - Status code equals 200"
+        },
+        {
+          "type": "BODY_CONTAINS",
+          "field": null,
+          "expected": "slug",
+          "actual": null,
+          "passed": true,
+          "message": "PASS - Response contains 'slug'"
+        }
+      ]
+    },
+    {
+      "id": "dj-user-1",
+      "provider": "DummyJSON",
+      "method": "GET",
+      "url": "https://dummyjson.com/users/1",
+      "expected_status": 200,
+      "note": "",
+      "attempts": 1,
+      "response_received": true,
+      "status": 200,
+      "status_text": "OK",
+      "latency_ms": 314,
+      "round_trip_ms": 377.1,
+      "body_bytes": 1423,
+      "content_type": "application/json; charset=utf-8",
+      "error": null,
+      "expected_match": true,
+      "all_assertions_passed": true,
+      "request_passed": true,
+      "assertions": [
+        {
+          "type": "STATUS_EQUALS",
+          "field": null,
+          "expected": 200,
+          "actual": 200,
+          "passed": true,
+          "message": "PASS - Status code equals 200"
+        },
+        {
+          "type": "JSON_FIELD_EQUALS",
+          "field": "id",
+          "expected": 1,
+          "actual": 1,
+          "passed": true,
+          "message": "PASS - Field id equals 1"
+        },
+        {
+          "type": "JSON_FIELD_EQUALS",
+          "field": "username",
+          "expected": "emilys",
+          "actual": "emilys",
+          "passed": true,
+          "message": "PASS - Field username equals emilys"
+        }
+      ]
+    },
+    {
+      "id": "dj-users-limit",
+      "provider": "DummyJSON",
+      "method": "GET",
+      "url": "https://dummyjson.com/users",
+      "expected_status": 200,
+      "note": "",
+      "attempts": 1,
+      "response_received": true,
+      "status": 200,
+      "status_text": "OK",
+      "latency_ms": 298,
+      "round_trip_ms": 343.8,
+      "body_bytes": 2849,
+      "content_type": "application/json; charset=utf-8",
+      "error": null,
+      "expected_match": true,
+      "all_assertions_passed": true,
+      "request_passed": true,
+      "assertions": [
+        {
+          "type": "STATUS_EQUALS",
+          "field": null,
+          "expected": 200,
+          "actual": 200,
+          "passed": true,
+          "message": "PASS - Status code equals 200"
+        },
+        {
+          "type": "JSON_FIELD_EQUALS",
+          "field": "limit",
+          "expected": 2,
+          "actual": 2,
+          "passed": true,
+          "message": "PASS - Field limit equals 2"
+        }
+      ]
+    },
+    {
+      "id": "dj-post-1",
+      "provider": "DummyJSON",
+      "method": "GET",
+      "url": "https://dummyjson.com/posts/1",
+      "expected_status": 200,
+      "note": "",
+      "attempts": 1,
+      "response_received": true,
+      "status": 200,
+      "status_text": "OK",
+      "latency_ms": 305,
+      "round_trip_ms": 336.01,
+      "body_bytes": 453,
+      "content_type": "application/json; charset=utf-8",
+      "error": null,
+      "expected_match": true,
+      "all_assertions_passed": true,
+      "request_passed": true,
+      "assertions": [
+        {
+          "type": "STATUS_EQUALS",
+          "field": null,
+          "expected": 200,
+          "actual": 200,
+          "passed": true,
+          "message": "PASS - Status code equals 200"
+        },
+        {
+          "type": "JSON_FIELD_EQUALS",
+          "field": "id",
+          "expected": 1,
+          "actual": 1,
+          "passed": true,
+          "message": "PASS - Field id equals 1"
+        },
+        {
+          "type": "BODY_CONTAINS",
+          "field": null,
+          "expected": "userId",
+          "actual": null,
+          "passed": true,
+          "message": "PASS - Response contains 'userId'"
+        }
+      ]
+    },
+    {
+      "id": "dj-posts-limit",
+      "provider": "DummyJSON",
+      "method": "GET",
+      "url": "https://dummyjson.com/posts",
+      "expected_status": 200,
+      "note": "",
+      "attempts": 1,
+      "response_received": true,
+      "status": 200,
+      "status_text": "OK",
+      "latency_ms": 344,
+      "round_trip_ms": 357.53,
+      "body_bytes": 994,
+      "content_type": "application/json; charset=utf-8",
+      "error": null,
+      "expected_match": true,
+      "all_assertions_passed": true,
+      "request_passed": true,
+      "assertions": [
+        {
+          "type": "STATUS_EQUALS",
+          "field": null,
+          "expected": 200,
+          "actual": 200,
+          "passed": true,
+          "message": "PASS - Status code equals 200"
+        },
+        {
+          "type": "JSON_FIELD_EQUALS",
+          "field": "limit",
+          "expected": 2,
+          "actual": 2,
+          "passed": true,
+          "message": "PASS - Field limit equals 2"
+        }
+      ]
+    },
+    {
+      "id": "dj-comments-limit",
+      "provider": "DummyJSON",
+      "method": "GET",
+      "url": "https://dummyjson.com/comments",
+      "expected_status": 200,
+      "note": "",
+      "attempts": 1,
+      "response_received": true,
+      "status": 200,
+      "status_text": "OK",
+      "latency_ms": 357,
+      "round_trip_ms": 377.13,
+      "body_bytes": 328,
+      "content_type": "application/json; charset=utf-8",
+      "error": null,
+      "expected_match": true,
+      "all_assertions_passed": true,
+      "request_passed": true,
+      "assertions": [
+        {
+          "type": "STATUS_EQUALS",
+          "field": null,
+          "expected": 200,
+          "actual": 200,
+          "passed": true,
+          "message": "PASS - Status code equals 200"
+        },
+        {
+          "type": "JSON_FIELD_EQUALS",
+          "field": "limit",
+          "expected": 2,
+          "actual": 2,
+          "passed": true,
+          "message": "PASS - Field limit equals 2"
+        }
+      ]
+    },
+    {
+      "id": "dj-todo-1",
+      "provider": "DummyJSON",
+      "method": "GET",
+      "url": "https://dummyjson.com/todos/1",
+      "expected_status": 200,
+      "note": "",
+      "attempts": 1,
+      "response_received": true,
+      "status": 200,
+      "status_text": "OK",
+      "latency_ms": 282,
+      "round_trip_ms": 293.62,
+      "body_bytes": 93,
+      "content_type": "application/json; charset=utf-8",
+      "error": null,
+      "expected_match": true,
+      "all_assertions_passed": true,
+      "request_passed": true,
+      "assertions": [
+        {
+          "type": "STATUS_EQUALS",
+          "field": null,
+          "expected": 200,
+          "actual": 200,
+          "passed": true,
+          "message": "PASS - Status code equals 200"
+        },
+        {
+          "type": "JSON_FIELD_EQUALS",
+          "field": "id",
+          "expected": 1,
+          "actual": 1,
+          "passed": true,
+          "message": "PASS - Field id equals 1"
+        },
+        {
+          "type": "JSON_FIELD_EQUALS",
+          "field": "completed",
+          "expected": false,
+          "actual": false,
+          "passed": true,
+          "message": "PASS - Field completed equals false"
+        }
+      ]
+    },
+    {
+      "id": "dj-quote-random",
+      "provider": "DummyJSON",
+      "method": "GET",
+      "url": "https://dummyjson.com/quotes/random",
+      "expected_status": 200,
+      "note": "",
+      "attempts": 1,
+      "response_received": true,
+      "status": 200,
+      "status_text": "OK",
+      "latency_ms": 283,
+      "round_trip_ms": 319.98,
+      "body_bytes": 133,
+      "content_type": "application/json; charset=utf-8",
+      "error": null,
+      "expected_match": true,
+      "all_assertions_passed": true,
+      "request_passed": true,
+      "assertions": [
+        {
+          "type": "STATUS_EQUALS",
+          "field": null,
+          "expected": 200,
+          "actual": 200,
+          "passed": true,
+          "message": "PASS - Status code equals 200"
+        },
+        {
+          "type": "BODY_CONTAINS",
+          "field": null,
+          "expected": "quote",
+          "actual": null,
+          "passed": true,
+          "message": "PASS - Response contains 'quote'"
+        },
+        {
+          "type": "HEADER_EXISTS",
+          "field": null,
+          "expected": "content-type",
+          "actual": "application/json; charset=utf-8",
+          "passed": true,
+          "message": "PASS - Header content-type exists"
+        }
+      ]
+    },
+    {
+      "id": "dj-recipe-1",
+      "provider": "DummyJSON",
+      "method": "GET",
+      "url": "https://dummyjson.com/recipes/1",
+      "expected_status": 200,
+      "note": "",
+      "attempts": 1,
+      "response_received": true,
+      "status": 200,
+      "status_text": "OK",
+      "latency_ms": 290,
+      "round_trip_ms": 310.42,
+      "body_bytes": 783,
+      "content_type": "application/json; charset=utf-8",
+      "error": null,
+      "expected_match": true,
+      "all_assertions_passed": true,
+      "request_passed": true,
+      "assertions": [
+        {
+          "type": "STATUS_EQUALS",
+          "field": null,
+          "expected": 200,
+          "actual": 200,
+          "passed": true,
+          "message": "PASS - Status code equals 200"
+        },
+        {
+          "type": "JSON_FIELD_EQUALS",
+          "field": "id",
+          "expected": 1,
+          "actual": 1,
+          "passed": true,
+          "message": "PASS - Field id equals 1"
+        },
+        {
+          "type": "BODY_CONTAINS",
+          "field": null,
+          "expected": "ingredients",
+          "actual": null,
+          "passed": true,
+          "message": "PASS - Response contains 'ingredients'"
+        }
+      ]
+    },
+    {
+      "id": "dj-create",
+      "provider": "DummyJSON",
+      "method": "POST",
+      "url": "https://dummyjson.com/posts/add",
+      "expected_status": 201,
+      "note": "Create returns 201",
+      "attempts": 1,
+      "response_received": true,
+      "status": 201,
+      "status_text": "Created",
+      "latency_ms": 321,
+      "round_trip_ms": 343.01,
+      "body_bytes": 41,
+      "content_type": "application/json; charset=utf-8",
+      "error": null,
+      "expected_match": true,
+      "all_assertions_passed": true,
+      "request_passed": true,
+      "assertions": [
+        {
+          "type": "STATUS_EQUALS",
+          "field": null,
+          "expected": 201,
+          "actual": 201,
+          "passed": true,
+          "message": "PASS - Status code equals 201"
+        },
+        {
+          "type": "JSON_FIELD_EQUALS",
+          "field": "title",
+          "expected": "api-probe",
+          "actual": "api-probe",
+          "passed": true,
+          "message": "PASS - Field title equals api-probe"
+        },
+        {
+          "type": "JSON_FIELD_EQUALS",
+          "field": "userId",
+          "expected": 1,
+          "actual": 1,
+          "passed": true,
+          "message": "PASS - Field userId equals 1"
+        }
+      ]
+    },
+    {
+      "id": "dj-put",
+      "provider": "DummyJSON",
+      "method": "PUT",
+      "url": "https://dummyjson.com/posts/1",
+      "expected_status": 200,
+      "note": "",
+      "attempts": 1,
+      "response_received": true,
+      "status": 200,
+      "status_text": "OK",
+      "latency_ms": 286,
+      "round_trip_ms": 314.73,
+      "body_bytes": 416,
+      "content_type": "application/json; charset=utf-8",
+      "error": null,
+      "expected_match": true,
+      "all_assertions_passed": true,
+      "request_passed": true,
+      "assertions": [
+        {
+          "type": "STATUS_EQUALS",
+          "field": null,
+          "expected": 200,
+          "actual": 200,
+          "passed": true,
+          "message": "PASS - Status code equals 200"
+        },
+        {
+          "type": "JSON_FIELD_EQUALS",
+          "field": "title",
+          "expected": "updated",
+          "actual": "updated",
+          "passed": true,
+          "message": "PASS - Field title equals updated"
+        }
+      ]
+    },
+    {
+      "id": "dj-patch",
+      "provider": "DummyJSON",
+      "method": "PATCH",
+      "url": "https://dummyjson.com/posts/1",
+      "expected_status": 200,
+      "note": "",
+      "attempts": 1,
+      "response_received": true,
+      "status": 200,
+      "status_text": "OK",
+      "latency_ms": 291,
+      "round_trip_ms": 298.77,
+      "body_bytes": 416,
+      "content_type": "application/json; charset=utf-8",
+      "error": null,
+      "expected_match": true,
+      "all_assertions_passed": true,
+      "request_passed": true,
+      "assertions": [
+        {
+          "type": "STATUS_EQUALS",
+          "field": null,
+          "expected": 200,
+          "actual": 200,
+          "passed": true,
+          "message": "PASS - Status code equals 200"
+        },
+        {
+          "type": "JSON_FIELD_EQUALS",
+          "field": "title",
+          "expected": "patched",
+          "actual": "patched",
+          "passed": true,
+          "message": "PASS - Field title equals patched"
+        }
+      ]
+    },
+    {
+      "id": "dj-delete",
+      "provider": "DummyJSON",
+      "method": "DELETE",
+      "url": "https://dummyjson.com/posts/1",
+      "expected_status": 200,
+      "note": "",
+      "attempts": 1,
+      "response_received": true,
+      "status": 200,
+      "status_text": "OK",
+      "latency_ms": 299,
+      "round_trip_ms": 342.55,
+      "body_bytes": 509,
+      "content_type": "application/json; charset=utf-8",
+      "error": null,
+      "expected_match": true,
+      "all_assertions_passed": true,
+      "request_passed": true,
+      "assertions": [
+        {
+          "type": "STATUS_EQUALS",
+          "field": null,
+          "expected": 200,
+          "actual": 200,
+          "passed": true,
+          "message": "PASS - Status code equals 200"
+        },
+        {
+          "type": "JSON_FIELD_EQUALS",
+          "field": "id",
+          "expected": 1,
+          "actual": 1,
+          "passed": true,
+          "message": "PASS - Field id equals 1"
+        },
+        {
+          "type": "JSON_FIELD_EQUALS",
+          "field": "isDeleted",
+          "expected": true,
+          "actual": true,
+          "passed": true,
+          "message": "PASS - Field isDeleted equals true"
+        }
+      ]
+    },
+    {
+      "id": "dj-head",
+      "provider": "DummyJSON",
+      "method": "HEAD",
+      "url": "https://dummyjson.com/products/1",
+      "expected_status": 200,
+      "note": "",
+      "attempts": 1,
+      "response_received": true,
+      "status": 200,
+      "status_text": "OK",
+      "latency_ms": 210,
+      "round_trip_ms": 245.43,
+      "body_bytes": 0,
+      "content_type": "application/json; charset=utf-8",
+      "error": null,
+      "expected_match": true,
+      "all_assertions_passed": true,
+      "request_passed": true,
+      "assertions": [
+        {
+          "type": "STATUS_EQUALS",
+          "field": null,
+          "expected": 200,
+          "actual": 200,
+          "passed": true,
+          "message": "PASS - Status code equals 200"
+        }
+      ]
+    },
+    {
+      "id": "dj-missing-product",
+      "provider": "DummyJSON",
+      "method": "GET",
+      "url": "https://dummyjson.com/products/999999",
+      "expected_status": 404,
+      "note": "Expected 404 for a missing resource",
+      "attempts": 1,
+      "response_received": true,
+      "status": 404,
+      "status_text": "Not Found",
+      "latency_ms": 350,
+      "round_trip_ms": 362.49,
+      "body_bytes": 48,
+      "content_type": "application/json; charset=utf-8",
+      "error": null,
+      "expected_match": true,
+      "all_assertions_passed": true,
+      "request_passed": true,
+      "assertions": [
+        {
+          "type": "STATUS_EQUALS",
+          "field": null,
+          "expected": 404,
+          "actual": 404,
+          "passed": true,
+          "message": "PASS - Status code equals 404"
+        },
+        {
+          "type": "BODY_CONTAINS",
+          "field": null,
+          "expected": "not found",
+          "actual": null,
+          "passed": true,
+          "message": "PASS - Response contains 'not found'"
+        }
+      ]
+    },
+    {
+      "id": "dj-login",
+      "provider": "DummyJSON",
+      "method": "POST",
+      "url": "https://dummyjson.com/auth/login",
+      "expected_status": 200,
+      "note": "Login returns an access token",
+      "attempts": 1,
+      "response_received": true,
+      "status": 200,
+      "status_text": "OK",
+      "latency_ms": 291,
+      "round_trip_ms": 312.38,
+      "body_bytes": 930,
+      "content_type": "application/json; charset=utf-8",
+      "error": null,
+      "expected_match": true,
+      "all_assertions_passed": true,
+      "request_passed": true,
+      "assertions": [
+        {
+          "type": "STATUS_EQUALS",
+          "field": null,
+          "expected": 200,
+          "actual": 200,
+          "passed": true,
+          "message": "PASS - Status code equals 200"
+        },
+        {
+          "type": "JSON_FIELD_EQUALS",
+          "field": "username",
+          "expected": "emilys",
+          "actual": "emilys",
+          "passed": true,
+          "message": "PASS - Field username equals emilys"
+        },
+        {
+          "type": "BODY_CONTAINS",
+          "field": null,
+          "expected": "accessToken",
+          "actual": null,
+          "passed": true,
+          "message": "PASS - Response contains 'accessToken'"
+        }
+      ]
+    },
+    {
+      "id": "dj-auth-me",
+      "provider": "DummyJSON",
+      "method": "GET",
+      "url": "https://dummyjson.com/auth/me",
+      "expected_status": 200,
+      "note": "Bearer token captured from the login response",
+      "attempts": 1,
+      "response_received": true,
+      "status": 200,
+      "status_text": "OK",
+      "latency_ms": 300,
+      "round_trip_ms": 339.87,
+      "body_bytes": 1423,
+      "content_type": "application/json; charset=utf-8",
+      "error": null,
+      "expected_match": true,
+      "all_assertions_passed": true,
+      "request_passed": true,
+      "assertions": [
+        {
+          "type": "STATUS_EQUALS",
+          "field": null,
+          "expected": 200,
+          "actual": 200,
+          "passed": true,
+          "message": "PASS - Status code equals 200"
+        },
+        {
+          "type": "JSON_FIELD_EQUALS",
+          "field": "username",
+          "expected": "emilys",
+          "actual": "emilys",
+          "passed": true,
+          "message": "PASS - Field username equals emilys"
+        }
+      ]
+    },
+    {
+      "id": "dj-auth-me-missing",
+      "provider": "DummyJSON",
+      "method": "GET",
+      "url": "https://dummyjson.com/auth/me",
+      "expected_status": 401,
+      "note": "Expected 401 without a token",
+      "attempts": 1,
+      "response_received": true,
+      "status": 401,
+      "status_text": "Unauthorized",
+      "latency_ms": 285,
+      "round_trip_ms": 297.93,
+      "body_bytes": 38,
+      "content_type": "application/json; charset=utf-8",
+      "error": null,
+      "expected_match": true,
+      "all_assertions_passed": true,
+      "request_passed": true,
+      "assertions": [
+        {
+          "type": "STATUS_EQUALS",
+          "field": null,
+          "expected": 401,
+          "actual": 401,
+          "passed": true,
+          "message": "PASS - Status code equals 401"
+        },
+        {
+          "type": "BODY_CONTAINS",
+          "field": null,
+          "expected": "Access Token is required",
+          "actual": null,
+          "passed": true,
+          "message": "PASS - Response contains 'Access Token is required'"
+        }
+      ]
+    }
+  ]
+}

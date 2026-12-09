@@ -34,3 +34,17 @@ Options: `--requests N` (default 1000), `--workers N` (default 20),
 
 See `../docs/benchmark-results.md` for the recorded numbers, methodology
 and limitations.
+
+## Public API validation
+
+`public_api_validation.py` sends 61 requests through API Probe to HTTPBin,
+JSONPlaceholder and DummyJSON. It is a sequential correctness and coverage run,
+not a stress test, and it uses a dedicated database
+(`data/public-validation.db`) so the personal database is not touched.
+
+```bash
+python benchmarks/public_api_validation.py
+```
+
+Results are written to `benchmarks/public-api-results.json`; the report is in
+`../docs/public-api-validation.md`.

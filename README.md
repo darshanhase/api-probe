@@ -207,6 +207,26 @@ measured request includes a SQLite insert. Methodology, interpretation and
 limitations are documented in
 [docs/benchmark-results.md](docs/benchmark-results.md).
 
+### Public API validation
+
+A separate run sent 61 requests through API Probe to HTTPBin, JSONPlaceholder
+and DummyJSON on 9 December 2026. It covered all 7 methods, headers, query
+parameters, JSON bodies, basic/bearer/API-key authentication, five assertion
+types and expected 3xx/4xx/5xx responses.
+
+| Metric | Result |
+|---|---|
+| Responses received | 61 / 61 (0 transport errors) |
+| Expected status matched | 61 / 61 |
+| Assertions passed | 138 / 138 |
+| Average latency | 291 ms |
+| P95 latency | 357 ms |
+
+This is a correctness and coverage check against third-party services, not a
+load test. Its latency is dominated by public-internet and provider response
+times. Methodology, per-provider results and limitations:
+[docs/public-api-validation.md](docs/public-api-validation.md).
+
 ## Security notes
 
 API Probe intentionally fetches user-supplied URLs, so it is shaped like an
@@ -258,5 +278,6 @@ of guessing.
 - [docs/database.md](docs/database.md) — schema, indexes, JSON columns and pragmas.
 - [docs/learning-guide.md](docs/learning-guide.md) — a guided walk through one GET and one POST.
 - [docs/interview-guide.md](docs/interview-guide.md) — questions and answers about the design.
-- [docs/benchmark-results.md](docs/benchmark-results.md) — methodology and full results.
-- [benchmarks/README.md](benchmarks/README.md) — how to run the benchmark script.
+- [docs/benchmark-results.md](docs/benchmark-results.md) — local benchmark methodology and full results.
+- [docs/public-api-validation.md](docs/public-api-validation.md) — public API coverage, results and limitations.
+- [benchmarks/README.md](benchmarks/README.md) — how to run the benchmark and validation scripts.
